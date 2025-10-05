@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Micah Fate Libadia">
+    <title>Trees by Joyce Kilmer</title>
+
+    <style>
+        body {
+            font-family: "Georgia", serif;
+            background: linear-gradient(to bottom, #c8e6c9, #f1f8e9);
+            text-align: center;
+            margin: 0;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #2e7d32;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px #a5d6a7;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: #4e342e;
+            font-style: italic;
+            margin-top: 0;
+        }
+
+        .poem {
+            background-color: #ffffffcc;
+            border-radius: 15px;
+            padding: 25px;
+            max-width: 600px;
+            margin: 40px auto;
+            box-shadow: 0 0 15px rgba(0,0,0,0.15);
+            line-height: 1.8;
+            font-size: 18px;
+            color: #2e2e2e;
+        }
+
+        footer {
+            margin-top: 20px;
+            font-style: italic;
+            color: #5d4037;
+        }
+    </style>
+</head>
+<body>
+    <h1>Trees</h1>
+    <h2>By Joyce Kilmer</h2>
+
+    <div class="poem">
+        <p>I think that I shall never see<br>
+        A poem lovely as a tree.</p>
+
+        <p>A tree whose hungry mouth is prest<br>
+        Against the earth’s sweet flowing breast;</p>
+
+        <p>A tree that looks at God all day,<br>
+        And lifts her leafy arms to pray;</p>
+
+        <p>A tree that may in Summer wear<br>
+        A nest of robins in her hair;</p>
+
+        <p>Upon whose bosom snow has lain;<br>
+        Who intimately lives with rain.</p>
+
+        <p>Poems are made by fools like me,<br>
+        But only God can make a tree.</p>
+    </div>
+
+    <footer>
+        Designed by: Micah Fate Libadia<br>
+        BS Office Administration, Polytechnic University of the Philippines
+    </footer>
+</body>
+</html>
